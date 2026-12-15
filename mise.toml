@@ -1,2 +1,3 @@
 [tools]
 go = "latest"
+"aqua:pressly/goose" = "3.27.3"

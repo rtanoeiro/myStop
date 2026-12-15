@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgres:17.9-alpine3.23
+    container_name: postgresql-mystop
+    environment:
+      POSTGRES_USER: mystop
+      POSTGRES_PASSWORD: mystop
+      POSTGRES_DB: mystop
+    ports:
+      - "127.0.0.1:5434:5432" # reachable from this machine only
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U mystop -d mystop"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  db-data:
