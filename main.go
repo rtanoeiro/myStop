@@ -28,7 +28,6 @@ func main() {
 	if errGetURL != nil {
 		return
 	}
-	fmt.Printf("Signed URL: %s", url)
 	_, errResp := http.Get(url)
 	if errResp != nil {
 		return
@@ -36,7 +35,6 @@ func main() {
 
 }
 
-// https://timetableapi.ptv.vic.gov.au/v3/routes?devid=3005017&signature=1076BCD9AEBEE502DF306F7E0F15F65CD8B8ED25
 func getURL(endpoint, apiKey, devID string) (string, error) {
 	if apiKey == "" || devID == "" {
 		fmt.Printf("Missing apiKey or devID")
@@ -51,7 +49,6 @@ func getURL(endpoint, apiKey, devID string) (string, error) {
 
 	devID = fmt.Sprintf("devid=%s", devID)
 	uriWithDevId := fmt.Sprintf("%s%s%s", endpoint, operator, devID)
-	fmt.Print("URI with DevID %s\n", uriWithDevId)
 
 	encodedURI := []byte(uriWithDevId)
 
