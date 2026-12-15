@@ -1,0 +1,65 @@
+{
+  "stops": [
+    {
+      "stop_distance": 0,
+      "stop_suburb": "string",
+      "route_type": 0,
+      "routes": [
+        {
+          "route_name": "string",
+          "route_number": "string",
+          "route_type": 0,
+          "route_id": 0,
+          "route_gtfs_id": "string",
+          "route_service_status": {
+            "description": "string",
+            "timestamp": "2026-12-15T03:21:45.123Z"
+          }
+        }
+      ],
+      "stop_latitude": 0,
+      "stop_longitude": 0,
+      "stop_sequence": 0,
+      "stop_id": 0,
+      "stop_name": "string",
+      "stop_landmark": "string"
+    }
+  ],
+  "routes": [
+    {
+      "route_name": "string",
+      "route_number": "string",
+      "route_type": 0,
+      "route_id": 0,
+      "route_gtfs_id": "string",
+      "route_service_status": {
+        "description": "string",
+        "timestamp": "2026-12-15T03:21:45.123Z"
+      }
+    }
+  ],
+  "outlets": [
+    {
+      "outlet_distance": 0,
+      "outlet_slid_spid": "string",
+      "outlet_name": "string",
+      "outlet_business": "string",
+      "outlet_latitude": 0,
+      "outlet_longitude": 0,
+      "outlet_suburb": "string",
+      "outlet_postcode": 0,
+      "outlet_business_hour_mon": "string",
+      "outlet_business_hour_tue": "string",
+      "outlet_business_hour_wed": "string",
+      "outlet_business_hour_thur": "string",
+      "outlet_business_hour_fri": "string",
+      "outlet_business_hour_sat": "string",
+      "outlet_business_hour_sun": "string",
+      "outlet_notes": "string"
+    }
+  ],
+  "status": {
+    "version": "string",
+    "health": 0
+  }
+}

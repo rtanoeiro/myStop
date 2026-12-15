@@ -1,0 +1,12 @@
+{
+  "route_types": [
+    {
+      "route_type_name": "string",
+      "route_type": 0
+    }
+  ],
+  "status": {
+    "version": "string",
+    "health": 0
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "message": "string",
+  "status": {
+    "version": "string",
+    "health": 0
+  }
+}

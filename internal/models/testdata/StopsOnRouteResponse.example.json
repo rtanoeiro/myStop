@@ -1,0 +1,45 @@
+{
+  "stops": [
+    {
+      "disruption_ids": [
+        0
+      ],
+      "stop_suburb": "string",
+      "route_type": 0,
+      "stop_latitude": 0,
+      "stop_longitude": 0,
+      "stop_sequence": 0,
+      "stop_ticket": {
+        "ticket_type": "string",
+        "zone": "string",
+        "is_free_fare_zone": true,
+        "ticket_machine": true,
+        "ticket_checks": true,
+        "vline_reservation": true,
+        "ticket_zones": [
+          0
+        ]
+      },
+      "interchange": [
+        {
+          "route_id": 0,
+          "advertised": true
+        }
+      ],
+      "stop_id": 0,
+      "stop_name": "string",
+      "stop_landmark": "string"
+    }
+  ],
+  "disruptions": {},
+  "geopath": [
+    {}
+  ],
+  "RequestUrl": [
+    "string"
+  ],
+  "status": {
+    "version": "string",
+    "health": 0
+  }
+}

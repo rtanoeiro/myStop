@@ -1,0 +1,20 @@
+{
+  "route": {
+    "route_service_status": {
+      "description": "string",
+      "timestamp": "2026-12-15T03:21:45.123Z"
+    },
+    "route_type": 0,
+    "route_id": 0,
+    "route_name": "string",
+    "route_number": "string",
+    "route_gtfs_id": "string",
+    "geopath": [
+      {}
+    ]
+  },
+  "status": {
+    "version": "string",
+    "health": 0
+  }
+}

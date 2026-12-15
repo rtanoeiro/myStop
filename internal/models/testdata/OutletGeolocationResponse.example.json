@@ -1,0 +1,26 @@
+{
+  "outlets": [
+    {
+      "outlet_distance": 0,
+      "outlet_slid_spid": "string",
+      "outlet_name": "string",
+      "outlet_business": "string",
+      "outlet_latitude": 0,
+      "outlet_longitude": 0,
+      "outlet_suburb": "string",
+      "outlet_postcode": 0,
+      "outlet_business_hour_mon": "string",
+      "outlet_business_hour_tue": "string",
+      "outlet_business_hour_wed": "string",
+      "outlet_business_hour_thur": "string",
+      "outlet_business_hour_fri": "string",
+      "outlet_business_hour_sat": "string",
+      "outlet_business_hour_sun": "string",
+      "outlet_notes": "string"
+    }
+  ],
+  "status": {
+    "version": "string",
+    "health": 0
+  }
+}

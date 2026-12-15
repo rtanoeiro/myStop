@@ -1,0 +1,30 @@
+{
+  "departures": [
+    {
+      "stop_id": 0,
+      "route_id": 0,
+      "run_id": 0,
+      "run_ref": "string",
+      "direction_id": 0,
+      "disruption_ids": [
+        0
+      ],
+      "scheduled_departure_utc": "2026-12-15T03:21:45.123Z",
+      "estimated_departure_utc": "2026-12-15T03:21:45.123Z",
+      "at_platform": true,
+      "platform_number": "string",
+      "flags": "string",
+      "departure_sequence": 0,
+      "departure_note": "string"
+    }
+  ],
+  "stops": {},
+  "routes": {},
+  "runs": {},
+  "directions": {},
+  "disruptions": {},
+  "status": {
+    "version": "string",
+    "health": 0
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "disruption": {
+    "disruption_id": 0,
+    "title": "string",
+    "url": "string",
+    "description": "string",
+    "disruption_status": "string",
+    "disruption_type": "string",
+    "published_on": "2026-12-15T03:21:45.123Z",
+    "last_updated": "2026-12-15T03:21:45.123Z",
+    "from_date": "2026-12-15T03:21:45.123Z",
+    "to_date": "2026-12-15T03:21:45.123Z",
+    "routes": [
+      {
+        "route_type": 0,
+        "route_id": 0,
+        "route_name": "string",
+        "route_number": "string",
+        "route_gtfs_id": "string",
+        "direction": {
+          "route_direction_id": 0,
+          "direction_id": 0,
+          "direction_name": "string",
+          "service_time": "string"
+        }
+      }
+    ],
+    "stops": [
+      {
+        "stop_id": 0,
+        "stop_name": "string"
+      }
+    ],
+    "colour": "string",
+    "display_on_board": true,
+    "display_status": true
+  },
+  "status": {
+    "version": "string",
+    "health": 0
+  }
+}

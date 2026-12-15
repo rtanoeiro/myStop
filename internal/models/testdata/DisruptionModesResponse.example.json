@@ -1,0 +1,12 @@
+{
+  "disruption_modes": [
+    {
+      "disruption_mode_name": "string",
+      "disruption_mode": 0
+    }
+  ],
+  "status": {
+    "version": "string",
+    "health": 0
+  }
+}

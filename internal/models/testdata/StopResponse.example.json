@@ -1,0 +1,91 @@
+{
+  "stop": {
+    "disruption_ids": [
+      0
+    ],
+    "station_type": "string",
+    "station_description": "string",
+    "route_type": 0,
+    "stop_location": {
+      "gps": {
+        "latitude": 0,
+        "longitude": 0
+      }
+    },
+    "stop_amenities": {
+      "toilet": true,
+      "taxi_rank": true,
+      "car_parking": "string",
+      "cctv": true
+    },
+    "stop_accessibility": {
+      "lighting": true,
+      "platform_number": 0,
+      "audio_customer_information": true,
+      "escalator": true,
+      "hearing_loop": true,
+      "lift": true,
+      "stairs": true,
+      "stop_accessible": true,
+      "tactile_ground_surface_indicator": true,
+      "waiting_room": true,
+      "wheelchair": {
+        "accessible_ramp": true,
+        "parking": true,
+        "telephone": true,
+        "toilet": true,
+        "low_ticket_counter": true,
+        "manouvering": true,
+        "raised_platform": true,
+        "ramp": true,
+        "secondary_path": true,
+        "raised_platform_shelther": true,
+        "steep_ramp": true
+      }
+    },
+    "stop_staffing": {
+      "fri_am_from": "string",
+      "fri_am_to": "string",
+      "fri_pm_from": "string",
+      "fri_pm_to": "string",
+      "mon_am_from": "string",
+      "mon_am_to": "string",
+      "mon_pm_from": "string",
+      "mon_pm_to": "string",
+      "ph_additional_text": "string",
+      "ph_from": "string",
+      "ph_to": "string",
+      "sat_am_from": "string",
+      "sat_am_to": "string",
+      "sat_pm_from": "string",
+      "sat_pm_to": "string",
+      "sun_am_from": "string",
+      "sun_am_to": "string",
+      "sun_pm_from": "string",
+      "sun_pm_to": "string",
+      "thu_am_from": "string",
+      "thu_am_to": "string",
+      "thu_pm_from": "string",
+      "thu_pm_to": "string",
+      "tue_am_from": "string",
+      "tue_am_to": "string",
+      "tue_pm_from": "string",
+      "tue_pm_to": "string",
+      "wed_am_from": "string",
+      "wed_am_to": "string",
+      "wed_pm_from": "string",
+      "wed_pm_To": "string"
+    },
+    "routes": [
+      {}
+    ],
+    "stop_id": 0,
+    "stop_name": "string",
+    "stop_landmark": "string"
+  },
+  "disruptions": {},
+  "status": {
+    "version": "string",
+    "health": 0
+  }
+}

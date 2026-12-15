@@ -1,0 +1,26 @@
+{
+  "stops": [
+    {
+      "disruption_ids": [
+        0
+      ],
+      "stop_distance": 0,
+      "stop_suburb": "string",
+      "stop_name": "string",
+      "stop_id": 0,
+      "route_type": 0,
+      "routes": [
+        {}
+      ],
+      "stop_latitude": 0,
+      "stop_longitude": 0,
+      "stop_landmark": "string",
+      "stop_sequence": 0
+    }
+  ],
+  "disruptions": {},
+  "status": {
+    "version": "string",
+    "health": 0
+  }
+}

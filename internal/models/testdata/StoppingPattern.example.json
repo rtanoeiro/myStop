@@ -1,0 +1,80 @@
+{
+  "disruptions": [
+    {
+      "disruption_id": 0,
+      "title": "string",
+      "url": "string",
+      "description": "string",
+      "disruption_status": "string",
+      "disruption_type": "string",
+      "published_on": "2026-12-15T03:21:45.123Z",
+      "last_updated": "2026-12-15T03:21:45.123Z",
+      "from_date": "2026-12-15T03:21:45.123Z",
+      "to_date": "2026-12-15T03:21:45.123Z",
+      "routes": [
+        {
+          "route_type": 0,
+          "route_id": 0,
+          "route_name": "string",
+          "route_number": "string",
+          "route_gtfs_id": "string",
+          "direction": {
+            "route_direction_id": 0,
+            "direction_id": 0,
+            "direction_name": "string",
+            "service_time": "string"
+          }
+        }
+      ],
+      "stops": [
+        {
+          "stop_id": 0,
+          "stop_name": "string"
+        }
+      ],
+      "colour": "string",
+      "display_on_board": true,
+      "display_status": true
+    }
+  ],
+  "departures": [
+    {
+      "skipped_stops": [
+        {
+          "stop_distance": 0,
+          "stop_suburb": "string",
+          "stop_name": "string",
+          "stop_id": 0,
+          "route_type": 0,
+          "stop_latitude": 0,
+          "stop_longitude": 0,
+          "stop_landmark": "string",
+          "stop_sequence": 0
+        }
+      ],
+      "stop_id": 0,
+      "route_id": 0,
+      "run_id": 0,
+      "run_ref": "string",
+      "direction_id": 0,
+      "disruption_ids": [
+        0
+      ],
+      "scheduled_departure_utc": "2026-12-15T03:21:45.123Z",
+      "estimated_departure_utc": "2026-12-15T03:21:45.123Z",
+      "at_platform": true,
+      "platform_number": "string",
+      "flags": "string",
+      "departure_sequence": 0,
+      "departure_note": "string"
+    }
+  ],
+  "stops": {},
+  "routes": {},
+  "runs": {},
+  "directions": {},
+  "status": {
+    "version": "string",
+    "health": 0
+  }
+}

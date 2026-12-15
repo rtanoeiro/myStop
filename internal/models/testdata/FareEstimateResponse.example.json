@@ -1,0 +1,32 @@
+{
+  "FareEstimateResultStatus": {
+    "StatusCode": 0,
+    "Message": "string"
+  },
+  "FareEstimateResult": {
+    "IsEarlyBird": true,
+    "IsJourneyInFreeTramZone": true,
+    "IsThisWeekendJourney": true,
+    "ZoneInfo": {
+      "MinZone": 0,
+      "MaxZone": 0,
+      "UniqueZones": [
+        0
+      ]
+    },
+    "PassengerFares": [
+      {
+        "PassengerType": "string",
+        "Fare2HourPeak": 0,
+        "Fare2HourOffPeak": 0,
+        "FareDailyPeak": 0,
+        "FareDailyOffPeak": 0,
+        "Pass7Days": 0,
+        "Pass28To69DayPerDay": 0,
+        "Pass70PlusDayPerDay": 0,
+        "WeekendCap": 0,
+        "HolidayCap": 0
+      }
+    ]
+  }
+}

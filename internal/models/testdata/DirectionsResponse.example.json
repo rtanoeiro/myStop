@@ -1,0 +1,15 @@
+{
+  "directions": [
+    {
+      "route_direction_description": "string",
+      "direction_id": 0,
+      "direction_name": "string",
+      "route_id": 0,
+      "route_type": 0
+    }
+  ],
+  "status": {
+    "version": "string",
+    "health": 0
+  }
+}
