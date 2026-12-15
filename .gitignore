@@ -1,3 +1,5 @@
 .claude
 */test
 .env
+## design docs, markdown files, etc.
+docs/*
