@@ -1,10 +1,11 @@
 version: "2"
 sql:
 - engine: "postgresql"
-  schema: "internal/database/schema"
-  queries: "internal/database/queries"
+  schema: "cmd/internal/database/schema"
+  queries: "cmd/internal/database/queries"
   gen:
     go:
       package: "database"
-      out: "internal/database"
+      out: "cmd/internal/database"
+      sql_package: "pgx/v5"
       emit_pointers_for_null_types: false

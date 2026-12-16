@@ -11,7 +11,21 @@ type Route struct {
 	RouteNumber string
 }
 
+type RouteStop struct {
+	RouteID      int32
+	RouteTypeID  int32
+	StopID       int32
+	StopSequence int32
+}
+
 type RouteType struct {
 	ID   int32
 	Name string
+}
+
+type Stop struct {
+	RouteTypeID int32
+	ID          int32
+	Name        string
+	Suburb      string
 }

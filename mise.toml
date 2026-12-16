@@ -1,3 +1,10 @@
 [tools]
 go = "latest"
 "aqua:pressly/goose" = "3.27.3"
+
+[tasks.firstRun]
+description = """
+First run that populates the Database with Transport methods,
+and all stops available in API
+"""
+run = "go run ./cmd/setup"

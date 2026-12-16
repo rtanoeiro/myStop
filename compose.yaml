@@ -16,5 +16,15 @@ services:
       timeout: 3s
       retries: 20
 
+  # Web UI: http://localhost:8081/?pgsql=db&username=mystop&db=mystop
+  adminer:
+    image: adminer:5.5.1
+    container_name: adminer-mystop
+    ports:
+      - "127.0.0.1:8081:8080" # reachable from this machine only
+    depends_on:
+      db:
+        condition: service_healthy
+
 volumes:
   db-data:
