@@ -2,6 +2,7 @@ package main
 
 import (
 	"fmt"
+	"log/slog"
 	"myStop/cmd/internal/database"
 	"myStop/cmd/internal/models"
 	"slices"
@@ -34,6 +35,10 @@ func GetRouteTypesUpdateCommands(apiRouteTypes models.RouteTypesResponse, existi
 	if err != nil {
 		return nil, err
 	}
+	slog.Info("compared route types",
+		"api", len(apiRouteTypes.RouteTypes),
+		"database", len(existingRouteTypes),
+		"commands", len(inserts))
 
 	return commands, nil
 }
