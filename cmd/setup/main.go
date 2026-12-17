@@ -10,6 +10,7 @@ import (
 	"myStop/cmd/internal/models"
 	"myStop/cmd/internal/ptv"
 	"os"
+	"slices"
 
 	"github.com/joho/godotenv"
 )
@@ -53,6 +54,7 @@ func run() error {
 
 	defer setup.db.Close()
 
+	// ----- STEP 1: GET Route Types (Tram, Train, etc) -----
 	apiRouteTypes, err := getRouteTypes(setup)
 	if err != nil {
 		return fmt.Errorf("get route types from PTV: %w", err)
@@ -65,12 +67,24 @@ func run() error {
 		return fmt.Errorf("list existing route types: %w", err)
 	}
 
-	insertCommands, err := GetRouteTypesUpdateCommands(apiRouteTypes, existingRouteTypes)
-	if err != nil {
-		return fmt.Errorf("create commands: %w", err)
-	}
+	routeTypeCommands := GetRouteTypesUpdateCommands(apiRouteTypes, existingRouteTypes)
 
-	for _, cmd := range insertCommands {
+	// ----- STEP 2: GET Routes (Tram 1, Tram 6, Train Upfield, etc.) -----
+	apiRoutes, err := getRoutes(setup)
+	if err != nil {
+		return fmt.Errorf("get routes from PTV: %w", err)
+	}
+	if len(apiRoutes.Routes) == 0 {
+		return errors.New("PTV returned 0 routes, likely an error, aborting run")
+	}
+	existingRoutes, err := setup.db.ListRoutes(context.Background())
+	if err != nil {
+		return fmt.Errorf("list existing routes: %w", err)
+	}
+	routeCommands := GetRoutesUpdateCommands(apiRoutes, existingRoutes)
+
+	// Prints only after all calls worked.
+	for _, cmd := range slices.Concat(routeTypeCommands, routeCommands) {
 		fmt.Print(cmd)
 		fmt.Print("\n")
 	}

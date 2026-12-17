@@ -38,38 +38,25 @@ func TestGetRouteTypesUpdateCommands(t *testing.T) {
 			db:   []database.RouteType{{ID: 3, Name: "Vline"}},
 			want: []string{"UPDATE route_types SET name = 'V/Line' WHERE id = 3;"},
 		},
+		{
+			name: "all together, in order",
+			api:  []models.RouteType{{RouteType: 3, RouteTypeName: "V/Line"}, {RouteType: 1, RouteTypeName: "Tram"}},
+			db:   []database.RouteType{{ID: 9, Name: "Ferry"}, {ID: 3, Name: "Vline"}},
+			want: []string{
+				"INSERT INTO route_types (id, name) VALUES (1, 'Tram');",
+				"UPDATE route_types SET name = 'V/Line' WHERE id = 3;",
+				"DELETE FROM route_types WHERE id = 9;",
+			},
+		},
 	}
 
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
-			got, err := GetRouteTypesUpdateCommands(models.RouteTypesResponse{RouteTypes: tt.api}, tt.db)
-			if err != nil {
-				t.Fatalf("unexpected error: %v", err)
-			}
+			got := GetRouteTypesUpdateCommands(models.RouteTypesResponse{RouteTypes: tt.api}, tt.db)
 			if !slices.Equal(got, tt.want) {
 				t.Errorf("got %q, want %q", got, tt.want)
 			}
 		})
-	}
-}
-
-func TestCreateCommandsRejectsUnknownType(t *testing.T) {
-	_, err := createCommands([]Statement{{Type: "banana"}})
-	if err == nil {
-		t.Error("got no error, want one")
-	}
-}
-
-func TestMergeStatements(t *testing.T) {
-	inserts := []Statement{{Type: statementInsert}}
-	updates := []Statement{{Type: statementUpdate}}
-	deletes := []Statement{{Type: statementDelete}}
-
-	got := mergeStatements(inserts, updates, deletes)
-
-	want := []Statement{{Type: statementInsert}, {Type: statementUpdate}, {Type: statementDelete}}
-	if !slices.Equal(got, want) {
-		t.Errorf("got %v, want %v", got, want)
 	}
 }
 
