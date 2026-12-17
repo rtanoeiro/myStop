@@ -41,7 +41,6 @@ func Connect(ctx context.Context, dbString string) (*Database, error) {
 	}
 
 	slog.Info("Successfully connected to database")
-
 	return &Database{
 		Queries: New(conn),
 		pool:    conn,

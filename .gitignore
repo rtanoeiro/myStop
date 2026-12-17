@@ -3,3 +3,4 @@
 .env
 ## design docs, markdown files, etc.
 docs/*
+cmd/setup/commands/*.sql
