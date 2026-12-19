@@ -83,6 +83,8 @@ func run() error {
 	}
 	routeCommands := GetRoutesUpdateCommands(apiRoutes, existingRoutes)
 
+	// ----- STEP 3: GET Stops for each Route (Stop 1 for Train 1, Stop 2 for Train 2, etc...) -----
+
 	// Prints only after all calls worked.
 	for _, cmd := range slices.Concat(routeTypeCommands, routeCommands) {
 		fmt.Print(cmd)

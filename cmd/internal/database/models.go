@@ -24,8 +24,10 @@ type RouteType struct {
 }
 
 type Stop struct {
-	RouteTypeID int32
 	ID          int32
+	StopLat     float32
+	StopLong    float32
+	RouteTypeID int32
 	Name        string
 	Suburb      string
 }

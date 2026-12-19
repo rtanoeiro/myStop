@@ -1,10 +1,12 @@
 -- +goose Up
 -- PTV identifies a stop by its transport type and its ID together.
 CREATE TABLE stops (
-    route_type_id INTEGER NOT NULL REFERENCES route_types (id),
-    id            INTEGER NOT NULL,
-    name          TEXT    NOT NULL,
-    suburb        TEXT    NOT NULL,
+    id              INTEGER NOT NULL,
+    stop_lat        REAL NOT NULL,
+    stop_long       REAL NOT NULL,
+    route_type_id   INTEGER NOT NULL REFERENCES route_types (id),
+    name            TEXT    NOT NULL,
+    suburb          TEXT    NOT NULL,
     PRIMARY KEY (route_type_id, id)
 );
 

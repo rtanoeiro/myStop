@@ -1,6 +1,7 @@
 [tools]
 go = "latest"
 "aqua:pressly/goose" = "3.27.3"
+sqlc = "latest"
 
 [tasks.firstRun]
 description = """
@@ -8,3 +9,7 @@ First run that populates the Database with Transport methods,
 and all stops available in API
 """
 run = "go run ./cmd/setup > ./cmd/setup/commands/commands.sql"
+
+[tasks.test]
+description = "Run all Go tests"
+run = "go test ./..."
